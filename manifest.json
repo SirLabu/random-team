@@ -1,0 +1,17 @@
+{
+  "visualization": {
+    "id": "wheel_jadwal_v1",
+    "name": "Wheel Jadwal Mingguan",
+    "description": "Wheel jadwal mingguan dengan cuti - converted from user HTML",
+    "iconUrl": "icon.png",
+    "resource": "index.html"
+  },
+  "components": {
+    "html": {
+      "name": "index.html"
+    },
+    "js": {
+      "name": "index.js"
+    }
+  }
+}
